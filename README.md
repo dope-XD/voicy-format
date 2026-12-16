@@ -10,11 +10,11 @@ paragraphs, numbered and bulleted lists, and email layout. It never rewords or a
 
 ## Use it by hand with Ollama
 
-Download `voicy-format-v4.q8_0.gguf` from the [latest release](../../releases/latest), then put this
+Download `voicy-format-v5.q8_0.gguf` from the [latest release](../../releases/latest), then put this
 next to it as `Modelfile` and run `ollama create voicy-format -f Modelfile`:
 
 ```
-FROM ./voicy-format-v4.q8_0.gguf
+FROM ./voicy-format-v5.q8_0.gguf
 TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
 {{ .Content }}<|im_end|>
 {{ end }}<|im_start|>assistant
